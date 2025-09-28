@@ -1,0 +1,16 @@
+
+:root{
+  --primary:#0b2a3b;
+  --accent:#ff6600;
+}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;padding:0;margin:0;background:#f8fafc;color:#102a43}
+.navbar.bg-primary{background:var(--primary)!important}
+a.navbar-brand{font-weight:700}
+.hero h1{letter-spacing:1px}
+.card-hover{transition:transform .25s,box-shadow .25s}
+.card-hover:hover{transform:translateY(-6px);box-shadow:0 12px 30px rgba(11,42,59,0.12)}
+.btn-warning{background:var(--accent);border:none}
+.btn-outline-light{border-color:rgba(255,255,255,0.15);color:#fff}
+footer.bg-primary{background:var(--primary)}
+.animate{animation:fadeInUp .8s ease forwards;opacity:0}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
